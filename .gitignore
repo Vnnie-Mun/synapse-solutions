@@ -1,0 +1,18 @@
+# Node / Next
+node_modules
+.next
+out
+.env
+.env.local
+
+# Python / FastAPI
+__pycache__
+.venv
+*.pyc
+
+# OS
+.DS_Store
+
+# Docker
+*.pid
+**/db_data
